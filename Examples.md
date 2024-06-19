@@ -9,7 +9,7 @@ Accept: application/json
 POST http://localhost:8181/realms/spring-microservices-realm/protocol/openid-connect/token
 Accept: application/json
 
-grant_type=client_credentials&client_id=vartz&client_secret=lbgu8Wr630KFGj7kDUC9b0FNWfTrRRSv
+grant_type=client_credentials&client_id=user&client_secret=lbgu8Wr630KFGj7kDUC9b0FNWfTrRRSv
 
 
 ### Testing Authorization with JWT
