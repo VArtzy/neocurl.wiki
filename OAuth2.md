@@ -1,6 +1,6 @@
 ## OAuth2 Flow Example
 
-```
+```http
 ### Testing API Gateway
 GET http://localhost:9001/api/product
 Accept: application/json
